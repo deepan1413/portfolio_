@@ -27,10 +27,24 @@ export const portfolio = {
     summary:
       'Currently working as an IT Engineer at eTOP Trading LLC, a Dubai-based provider of IT security and access management solutions.',
     bullets: [
-      'The company supplies ID card printing, biometric time and attendance, and access control systems.',
-      'Its product portfolio also includes Wacom digital signature solutions and security software.',
+      'Deploy, configure, and troubleshoot enterprise biometric attendance, access control, and ELV systems.',
+      'Provide remote and on-site technical support, system integration, and issue resolution for clients.',
+      'Manage internal IT infrastructure, including hardware, software, network connectivity, and technical operations.',
+      'Administer Windows Server file-sharing services, shared folder permissions, and network resource access.',
+      'Maintain system reliability through technical diagnostics, preventive maintenance, and configuration management.',
     ],
-    tech: [],
+    tech: [
+      'Windows Server',
+      'IT Infrastructure',
+      'ELV Systems',
+      'Networking',
+      'SMB File Sharing',
+      'Access Control',
+      'Biometric Systems',
+      'System Integration',
+      'Remote Support',
+      'Access Management',
+    ],
   },
   {
     id: 1,
