@@ -2,11 +2,11 @@ import { Instagram } from "lucide-react";
 
 export const portfolio = {
   name: 'Deepan L',
-  role: 'Flutter & MERN Stack Developer',
+  role: 'IT Engineer and Software Developer',
   tagline: 'Building production-ready Flutter apps, full-stack web platforms, and AI-powered experiences.',
   location: 'Dubai, United Arab Emirates',
   availability: 'Open to work — Flutter, mobile & full-stack developer roles in the UAE',
-  about: "I'm a Flutter and MERN stack developer and a B.Tech Computer Science graduate (2026), now based in Dubai. During my Flutter Developer internship at Movenetics Digital, I built production features across payments, authentication, and real-time notifications. Outside work, I build AI-powered tools, real-time safety and social apps, and immersive 3D web experiences. I also have hands-on knowledge of industrial automation (PLC and HMI) and IoT with ESP32 and Arduino.",
+  about: "I'm an IT engineer and software developer with a B.Tech in Computer Science and Engineering (2026), based in Dubai. During my Flutter Developer internship at Movenetics Digital, I built production features across payments, authentication, and real-time notifications. Outside work, I build AI-powered tools, real-time safety and social apps, and immersive 3D web experiences. I also have hands-on knowledge of industrial automation (PLC and HMI) and IoT with ESP32 and Arduino.",
   resume: '/resume.pdf',
 
   contact: {
@@ -18,6 +18,20 @@ export const portfolio = {
   },
 
   experience:  [
+  {
+    id: 5,
+    company: 'eTOP Trading LLC',
+    role: 'IT Engineer',
+    location: 'Dubai, United Arab Emirates',
+    period: 'Nov 2026 – Present',
+    summary:
+      'Currently working as an IT Engineer at eTOP Trading LLC, a Dubai-based provider of IT security and access management solutions.',
+    bullets: [
+      'The company supplies ID card printing, biometric time and attendance, and access control systems.',
+      'Its product portfolio also includes Wacom digital signature solutions and security software.',
+    ],
+    tech: [],
+  },
   {
     id: 1,
     company: 'Movenetics Digital Private Limited',
