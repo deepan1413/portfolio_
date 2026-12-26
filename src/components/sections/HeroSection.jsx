@@ -91,7 +91,6 @@ export const HeroSection = ({ name, role, tagline, contact }) => {
             variants={itemVariants}
             className="text-2xl md:text-3xl font-semibold mb-6"
           >
-            <span className="text-gray-400">Specialized in </span>
             <span className="bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent">
               {role}
             </span>
